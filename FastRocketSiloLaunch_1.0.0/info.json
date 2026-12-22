@@ -5,8 +5,8 @@
   "author": "savva",
   "factorio_version": "2.1",
   "space_travel_required": true,
-  "dependencies": ["base >= 2.1.18", "space-age", "! FastRocketStart", "! keep-space-inventory"],
+  "dependencies": ["base >= 2.1.18", "space-age", "! keep-space-inventory"],
   "migrates_from": ["FastRocketStart"],
-  "homepage": "https://github.com/savva9/FastRocketSiloLaunch-FatorioMod",
+  "homepage": "https://github.com/savva9/savva9-FastRocketSiloLaunch-FactorioMod",
   "description": "Board with a full inventory using the standard platform selector. Items and ammo move to silo trash only at launch. Equipped guns and armor stay with you. Requires Space Age."
 }

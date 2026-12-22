@@ -54,11 +54,8 @@ script.on_event(defines.events.on_rocket_launch_ordered, function(e)
   if not character or not character.valid or character.type ~= "character" then return end
   if storage.reserved then finish_preview() end
   local job = flight.collect(character, e.rocket_silo)
-  local count = flight.unload(job)
-  if count > 0 then
+  if flight.unload(job) > 0 then
     storage.overflow[#storage.overflow+1] = job
-    player = player or character.player
-    if player then player.print({"frsl.pending",count}) end
   end
 end)
 
