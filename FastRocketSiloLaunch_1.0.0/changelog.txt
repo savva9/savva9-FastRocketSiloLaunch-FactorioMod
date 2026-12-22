@@ -1,0 +1,10 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-22
+  Features:
+    - Use the standard platform selector with a full inventory.
+    - Leave carried items, ammunition and personal trash in the rocket silo on departure.
+    - Keep equipped guns and armor. Opening and closing the silo leaves your inventory untouched.
+    - Queue overflow until trash slots become available. Choose 20 or 300 slots at startup.
+  Locale:
+    - English, Russian, German, Spanish, French, Japanese, Polish, Brazilian Portuguese, Ukrainian and Simplified Chinese.
