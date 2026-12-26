@@ -4,13 +4,13 @@
 
 Use **Travel to space platform** with a full inventory. Opening the silo and browsing destinations leave your items in place. Only a confirmed passenger launch sends your backpack contents and ammunition to the silo. You keep your equipped weapons and armor.
 
-[Download v1.0.0](https://github.com/savva9/savva9-FastRocketSiloLaunch-FactorioMod/releases/download/v1.0.0/FastRocketSiloLaunch_1.0.0.zip) · [Changelog](FastRocketSiloLaunch_1.0.0/changelog.txt) · [MIT license](LICENSE)
+[Download v1.0.1](https://github.com/savva9/savva9-FastRocketSiloLaunch-FactorioMod/releases/download/v1.0.1/FastRocketSiloLaunch_1.0.1.zip) · [Changelog](FastRocketSiloLaunch_1.0.1/changelog.txt) · [MIT license](LICENSE)
 
 ![Choose a destination while your inventory is still full](screenshots/choose-platform.png)
 
 ## Install and fly
 
-1. Install **Factorio 2.1.18 or later in the 2.1 series** with **Space Age**. Place `FastRocketSiloLaunch_1.0.0.zip` in the mods folder, usually `%APPDATA%\Factorio\mods` on Windows. Leave it zipped.
+1. Install **Factorio 2.1.18 or later in the 2.1 series** with **Space Age**. Place `FastRocketSiloLaunch_1.0.1.zip` in the mods folder, usually `%APPDATA%\Factorio\mods` on Windows. Leave it zipped.
 2. Restart Factorio and enable **Fast Rocket Silo Launch**.
 3. Unlock space travel and walk up to a silo with a ready rocket and an empty cargo hold. Finish handcrafting and clear your cursor.
 4. Open the silo and use **Travel to space platform**. Choose a platform to launch, or close the window to keep working.
@@ -44,7 +44,7 @@ You can take items from the trash slots yourself or have logistic robots collect
 
 ## Source and testing
 
-[Launch handling](FastRocketSiloLaunch_1.0.0/control.lua) · [Item transfer](FastRocketSiloLaunch_1.0.0/flight.lua) · [Test instructions](tests/README.md) · [Mod Portal description](Fast%20Rocket%20Silo%20Launch-Description.md)
+[Launch handling](FastRocketSiloLaunch_1.0.1/control.lua) · [Item transfer](FastRocketSiloLaunch_1.0.1/flight.lua) · [Test instructions](tests/README.md) · [Mod Portal description](Fast%20Rocket%20Silo%20Launch-Description.md)
 
 Tested on Factorio 2.1.28 with Space Age. Includes English, Russian, German, Spanish, French, Japanese, Polish, Brazilian Portuguese, Ukrainian and Simplified Chinese.
 
